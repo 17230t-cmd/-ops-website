@@ -497,6 +497,34 @@ section:not(.hero) {
   animation: marquee 24s linear infinite;
 }
 
+.marquee-token {
+  display: inline;
+}
+
+.marquee-slash {
+  display: inline-block;
+  margin: 0 0.16em;
+  padding: 0.02em 0.02em;
+  line-height: 1.12;
+  overflow: visible;
+  vertical-align: baseline;
+}
+
+.marquee-tail-gap {
+  display: inline-block;
+  width: 0.08em;
+  flex: 0 0 auto;
+}
+
+@supports (-webkit-touch-callout: none) {
+  .marquee-slash {
+    -webkit-font-smoothing: antialiased;
+    backface-visibility: hidden;
+    text-shadow: 0 0 0 currentColor;
+    text-rendering: geometricPrecision;
+  }
+}
+
 .product-stage {
   display: grid;
   grid-template-columns: minmax(240px, 1fr) minmax(340px, 1.12fr) minmax(240px, 1fr);
