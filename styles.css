@@ -480,6 +480,7 @@ section:not(.hero) {
 .marquee {
   display: flex;
   overflow: hidden;
+  min-height: clamp(96px, 9vw, 132px);
   margin: clamp(72px, 12vw, 150px) calc(var(--pad) * -1) 0;
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
@@ -488,11 +489,11 @@ section:not(.hero) {
 
 .marquee div {
   min-width: max-content;
-  padding: 18px 0;
+  padding: 24px 0 26px;
   font-size: clamp(2.4rem, 7vw, 7.8rem);
   font-weight: 900;
   font-style: italic;
-  line-height: 1.05;
+  line-height: 1.12;
   animation: marquee 24s linear infinite;
 }
 
